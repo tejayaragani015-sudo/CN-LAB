@@ -1,0 +1,149 @@
+C:\Users\tejay\OneDrive\Desktop\CN-LAB\EXP-1>code .
+
+C:\Users\tejay\OneDrive\Desktop\CN-LAB\EXP-1>inconfig
+'inconfig' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\tejay\OneDrive\Desktop\CN-LAB\EXP-1>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : TEJA
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek PCIe GbE Family Controller
+   Physical Address. . . . . . . . . : B0-5C-DA-20-2A-5F
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Unknown adapter Local Area Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9
+   Physical Address. . . . . . . . . : 00-FF-0F-81-8B-78
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : DA-12-65-7C-86-23
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : FA-12-65-7C-86-23
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8822BE 802.11ac PCIe Adapter
+   Physical Address. . . . . . . . . : D8-12-65-7C-86-23
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2409:40f0:115b:5ca6:5120:9143:e97:abae(Preferred)
+   Temporary IPv6 Address. . . . . . : 2409:40f0:1b:c1fb:3c4f:905b:1bfb:6e8d(Preferred)
+   Temporary IPv6 Address. . . . . . : 2409:40f0:115b:5ca6:5cc:fa8d:7a69:f805(Preferred)
+   Link-local IPv6 Address . . . . . : fe80::1d5b:8ec5:afb0:5a45%9(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.179.151.116(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 21 December 2026 21:21:14
+   Lease Expires . . . . . . . . . . : 21 December 2026 22:21:13
+   Default Gateway . . . . . . . . . : fe80::688d:7fff:fe31:5044%9
+                                       fe80::5485:d4ff:febc:2152%9
+                                       10.179.151.207
+   DHCP Server . . . . . . . . . . . : 10.179.151.207
+   DHCPv6 IAID . . . . . . . . . . . : 98046565
+   DHCPv6 Client DUID. . . . . . . . : 00-01-01-00-31-30-78-09-B0-5C-DA-20-2A-5F
+   DNS Servers . . . . . . . . . . . : 10.179.151.207
+                                       2409:40f0:115b:5ca6::a0
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\tejay\OneDrive\Desktop\CN-LAB\EXP-1>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\tejay\OneDrive\Desktop\CN-LAB\EXP-1>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\tejay\OneDrive\Desktop\CN-LAB\EXP-1>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=124ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=142ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=148ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=162ms TTL=112
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 124ms, Maximum = 162ms, Average = 144ms
+
+C:\Users\tejay\OneDrive\Desktop\CN-LAB\EXP-1>nslookup google.com
+Server:  UnKnown
+Address:  10.179.151.207
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4007:804::200e
+          142.250.206.14
+
+
+C:\Users\tejay\OneDrive\Desktop\CN-LAB\EXP-1>tracert google.com
+
+Tracing route to google.com [2404:6800:4007:804::200e]
+over a maximum of 30 hops:
+
+  1     8 ms    17 ms    11 ms  2409:40f0:115b:5ca6::a0
+  2     *        *        *     Request timed out.
+  3   140 ms    99 ms    99 ms  2405:200:521a:31:3925::1
+  4     *        *        *     Request timed out.
+  5     *        *        *     Request timed out.
+  6   128 ms   202 ms   107 ms  2405:200:801:700::db2e
+  7     *        *        *     Request timed out.
+  8    92 ms    71 ms    74 ms  maa05s12-in-x0e.1e100.net [2404:6800:4007:804::200e]
+
+Trace complete.
+
+C:\Users\tejay\OneDrive\Desktop\CN-LAB\EXP-1>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+D8-12-65-7C-86-23   \Device\Tcpip_{739A49B3-7338-44EA-99B3-08E2A23ABCF3}
+B0-5C-DA-20-2A-5F   Disconnected
+00-FF-0F-81-8B-78   Media disconnected
+
+C:\Users\tejay\OneDrive\Desktop\CN-LAB\EXP-1>
